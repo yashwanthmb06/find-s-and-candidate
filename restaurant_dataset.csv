@@ -1,0 +1,8 @@
+Cuisine,Price,Distance,Rating,GoRestaurant
+Indian,Low,Near,High,Yes
+Chinese,High,Far,Medium,No
+Italian,Medium,Near,High,Yes
+Indian,Low,Far,Low,No
+Chinese,Medium,Near,High,Yes
+Italian,High,Far,Medium,No
+Indian,Medium,Near,High,Yes
